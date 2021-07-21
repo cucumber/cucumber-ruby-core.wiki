@@ -1,1 +1,1 @@
-Welcome to the cucumber-ruby-core wiki!
+[Overview of Cucumber Core internals](Cucumber-Core-Overview)
