@@ -1,5 +1,3 @@
-Welcome to the cucumber-ruby-core wiki!
-
 Cucumber Core is the [inner hexagon](http://alistair.cockburn.us/Hexagonal+architecture) for the [Ruby flavour of Cucumber](https://github.com/cucumber/cucumber-ruby). It contains the core domain logic to execute Cucumber features. It has no user interface, just a Ruby API.
 
 ## Overview
